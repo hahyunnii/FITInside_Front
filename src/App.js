@@ -13,6 +13,7 @@ import OrderDetail from './order/OrderDetail';
 import OrderList from "./order/OrderList";
 import OrderAdminList from "./order/OrderAdminList";
 import CouponAdmin from "./coupon/admin/CouponAdmin";
+import GoogleTokenCheck from "./auth/GoogleTokenCheck";
 
 const App = () => {
     return (
@@ -24,6 +25,7 @@ const App = () => {
                         <Route path="/" element={<Home />} /> {/* 홈 화면 */}
                         <Route path="/login" element={<Login />} /> {/* login 화면 */}
                         <Route path="/signup" element={<Signup />} /> {/* login 화면 */}
+                        <Route path="/tokenCheck" element={<GoogleTokenCheck />} /> {/* 구글 로그인 토큰 저장 화면 */}
                         <Route path="/me" element={<MyPage />} /> {/* mypage 화면 */}
                         <Route path="/product/:id" element={<ProductSection />} />
                         <Route path="/cart" element={<Cart />} /> {/* 장바구니 화면 */}
